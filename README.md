@@ -1,3 +1,3 @@
-#Mineswiper
-CBC fncj
-##controls
+# Mineswiper
+game about searching mines
+## controls
